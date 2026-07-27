@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Coffee TAB</title>
+
+<meta name="description" content="Three ways to support barista training and opportunities for young adults in Seattle: gift cards, coffee subscriptions, and donations.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Support Coffee TAB">
+<meta property="og:description" content="Gift cards, coffee subscriptions, and donations — every cup makes a difference.">
+<meta property="og:image" content="https://cdn.prod.website-files.com/6a3018c582665895194c0696/6a31abb9ff9ac9041241f039_coffee-tab-og1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="https://cdn.prod.website-files.com/6a3018c582665895194c0696/6a3019945d7469ba4c658ad8_Coffee-tab-logo.avif">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink:    #221f20;
+    --cream:  #f2ece3;
+    --paper:  #fbf8f4;
+    --rule:   rgba(34, 31, 32, 0.14);
+    --muted:  rgba(34, 31, 32, 0.62);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 56px 24px 72px;
+  }
+
+  /* ---- header ---- */
+
+  .logo {
+    display: block;
+    width: 132px;
+    height: auto;
+    margin: 0 auto 40px;
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 8vw, 3.1rem);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    text-transform: lowercase;
+    margin: 0 0 16px;
+    text-align: center;
+  }
+
+  .sub {
+    margin: 0 auto 44px;
+    max-width: 34ch;
+    text-align: center;
+    font-size: 1.02rem;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  /* ---- link rows ---- */
+
+  .rows { border-top: 1px solid var(--rule); }
+
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 26px 20px;
+    border-bottom: 1px solid var(--rule);
+    text-decoration: none;
+    color: inherit;
+    background: transparent;
+    transition: background 180ms ease, padding-left 180ms ease, color 180ms ease;
+  }
+
+  .row:hover,
+  .row:focus-visible {
+    background: var(--ink);
+    color: var(--paper);
+    padding-left: 30px;
+  }
+
+  .row:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+
+  .row-text { flex: 1; min-width: 0; }
+
+  .row-label {
+    display: block;
+    font-size: 1.22rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    text-transform: lowercase;
+  }
+
+  .row-note {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 180ms ease;
+  }
+
+  .row:hover .row-note,
+  .row:focus-visible .row-note { color: rgba(251, 248, 244, 0.68); }
+
+  .arrow {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    transition: transform 180ms ease;
+  }
+
+  .row:hover .arrow,
+  .row:focus-visible .arrow { transform: translateX(6px); }
+
+  /* ---- footer ---- */
+
+  footer {
+    margin-top: 44px;
+    text-align: center;
+    font-size: 0.74rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  footer a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+
+    <!-- Logo currently hotlinked from the Webflow CDN. To make this site fully
+         self-contained, download the file into assets/ and use the line below:
+         <img class="logo" src="assets/logo.avif" alt="Coffee TAB"> -->
+    <img class="logo"
+         src="assets/logo.png"
+         alt="Coffee TAB">
+
+    <h1>every cup makes a difference</h1>
+    <p class="sub">Three ways to support barista training and opportunities for young adults in Seattle.</p>
+
+    <nav class="rows">
+
+      <a class="row" href="https://coffeetab.shop.securetree.com/" target="_blank" rel="noopener">
+        <span class="row-text">
+          <span class="row-label">gift cards</span>
+          <span class="row-note">Give a cup, give a start</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="12" x2="19" y2="12"></line>
+          <polyline points="13 6 19 12 13 18"></polyline>
+        </svg>
+      </a>
+
+      <a class="row" href="https://square.link/u/AyQH5nsK?src=embed" target="_blank" rel="noopener">
+        <span class="row-text">
+          <span class="row-label">coffee subscriptions</span>
+          <span class="row-note">Beans at your door, monthly</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="12" x2="19" y2="12"></line>
+          <polyline points="13 6 19 12 13 18"></polyline>
+        </svg>
+      </a>
+
+      <a class="row" href="https://www.paypal.com/donate/?hosted_button_id=AAYKM42JPKQSC" target="_blank" rel="noopener">
+        <span class="row-text">
+          <span class="row-label">donate</span>
+          <span class="row-note">Fund the apprenticeship program</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="12" x2="19" y2="12"></line>
+          <polyline points="13 6 19 12 13 18"></polyline>
+        </svg>
+      </a>
+
+    </nav>
+
+    <footer>
+      <a href="https://www.coffeetab.org/" target="_blank" rel="noopener">coffeetab.org</a>
+    </footer>
+  </main>
+</body>
+</html>
